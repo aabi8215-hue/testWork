@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Большой улов — шахматная газета</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="newspaper">
+
+    <header class="paper-header" id="top">
+      <div class="issue-line">
+        <span>Шахматный архив</span>
+        <span>Специальный выпуск</span>
+        <span>Истории великих матчей</span>
+      </div>
+
+      <a class="masthead" href="#top">
+        <h1>Большой улов</h1>
+        <p>Газета о шахматах и людях, которые вошли в историю</p>
+      </a>
+
+      <nav class="paper-nav" aria-label="Разделы сайта">
+        <a href="#archive">Архив матчей</a>
+        <a href="#players">Шахматисты</a>
+        <a href="#about">О газете</a>
+      </nav>
+    </header>
+
+    <main>
+      <article class="lead-story">
+        <div class="lead-copy">
+          <p class="rubric">Главная тема номера</p>
+          <h2>Большие имена за одной доской</h2>
+
+          <p class="lead">
+            Карпов, Фишер, Таль и другие знаменитые шахматисты —
+            в истории матчей и партий, к которым хочется возвращаться.
+          </p>
+
+          <p>
+            В нашем архиве можно найти партии по имени шахматиста,
+            году и названию турнира.
+          </p>
+
+          <a class="paper-link" href="#archive">Перейти к архиву →</a>
+        </div>
+
+        <figure class="lead-photo">
+          <img
+            src="images/chess-duel.jpg"
+            alt="Два шахматиста обдумывают ход за доской"
+          >
+          <figcaption>
+            Шахматный поединок. Фотография для первой полосы.
+          </figcaption>
+        </figure>
+      </article>
+
+      <section class="archive" id="archive" aria-labelledby="archive-title">
+        <div class="section-heading">
+          <p class="rubric">Из подшивки</p>
+          <h2 id="archive-title">Матчи и соперники</h2>
+        </div>
+
+        <form class="search-form" id="game-search">
+          <label for="search">Поиск</label>
+          <input
+            type="search"
+            id="search"
+            placeholder="Фишер, Карпов, Таль..."
+          >
+
+          <label for="year">Год</label>
+          <select id="year">
+            <option value="">Любой год</option>
+          </select>
+
+          <label for="sortBy">Сортировка</label>
+          <select id="sortBy">
+            <option value="year">По году</option>
+            <option value="white">По имени</option>
+          </select>
+
+          <label for="order">Порядок</label>
+          <select id="order">
+            <option value="desc">По убыванию</option>
+            <option value="asc">По возрастанию</option>
+          </select>
+
+          <button type="submit">Найти</button>
+        </form>
+
+        <p class="small-note" id="search-status" role="status">
+          Загрузка партий...
+        </p>
+
+        <div class="match-list" id="game-list"></div>
+
+        <button class="load-more" type="button" hidden>
+          Показать ещё
+        </button>
+      </section>
+
+      <section class="players" id="players" aria-labelledby="players-title">
+        <div class="section-heading">
+          <p class="rubric">Герои шахматной хроники</p>
+          <h2 id="players-title">Люди за доской</h2>
+        </div>
+
+        <div class="columns">
+          <p>
+            У каждого шахматиста свой почерк. Одни терпеливо строят
+            позицию, другие ищут неожиданный ход и меняют ход партии
+            одним решением.
+          </p>
+
+          <p>
+            В этой газете будут собираться материалы о знаменитых
+            игроках, их соперниках и партиях, которые до сих пор
+            разбирают любители шахмат.
+          </p>
+
+          <p>
+            Начать можно с Фишера, Карпова и Таля, а затем пополнять
+            архив новыми именами и матчами.
+          </p>
+        </div>
+      </section>
+
+      <aside class="notice" id="about">
+        <p class="rubric">О проекте</p>
+        <h2>Шахматная история — ход за ходом</h2>
+        <p>
+          «Большой улов» — архив шахматных партий и историй
+          о знаменитых шахматистах.
+        </p>
+      </aside>
+    </main>
+
+    <footer class="paper-footer">
+      <span>Большой улов</span>
+      <span>Шахматная газета</span>
+      <a href="#top">На первую полосу ↑</a>
+    </footer>
+
+  </div>
+
+  <script type="module" src="script.js"></script>
+</body>
+</html>

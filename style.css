@@ -1,0 +1,165 @@
+body {
+  margin: 0;
+  background: #d8d0c1;
+  color: #26231e;
+  font-family: Georgia, "Times New Roman", serif;
+  line-height: 1.55;
+}
+
+.newspaper {
+  max-width: 1100px;
+  margin: 24px auto;
+  padding: 0 38px;
+  background: #f5f0e4;
+  border: 1px solid #b9b09e;
+}
+
+a {
+  color: inherit;
+}
+
+.paper-header {
+  border-bottom: 3px double #302d27;
+}
+
+.issue-line {
+  padding: 10px 0;
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  border-bottom: 1px solid #777064;
+  color: #615b50;
+  font-size: 11px;
+  text-transform: uppercase;
+}
+
+.masthead {
+  display: block;
+  padding: 16px 0 12px;
+  text-align: center;
+  text-decoration: none;
+}
+
+.masthead h1 {
+  margin: 0;
+  font-size: clamp(46px, 8vw, 78px);
+  font-weight: normal;
+  letter-spacing: -3px;
+  line-height: 1;
+}
+
+.masthead p {
+  margin: 8px 0 0;
+  font-size: 14px;
+  font-style: italic;
+}
+
+.paper-nav {
+  padding: 10px 0;
+  display: flex;
+  justify-content: center;
+  gap: 32px;
+  border-top: 1px solid #777064;
+}
+
+.paper-nav a {
+  font-size: 12px;
+  font-weight: bold;
+  text-decoration: none;
+  text-transform: uppercase;
+}
+
+.paper-nav a:hover,
+.paper-link:hover,
+.paper-footer a:hover {
+  text-decoration: underline;
+}
+
+.lead-story {
+  padding: 28px 0;
+  display: grid;
+  grid-template-columns: 1fr 0.9fr;
+  gap: 30px;
+  border-bottom: 1px solid #777064;
+}
+
+.rubric {
+  margin: 0 0 8px;
+  color: #6d5940;
+  font-size: 11px;
+  font-weight: bold;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.lead-story h2,
+.section-heading h2,
+.notice h2 {
+  margin: 0;
+  font-size: clamp(27px, 4vw, 40px);
+  font-weight: normal;
+  line-height: 1.15;
+}
+
+.lead-copy p:not(.rubric) {
+  font-size: 15px;
+}
+
+.lead-copy .lead {
+  margin-top: 17px;
+  font-size: 19px;
+}
+
+.paper-link {
+  display: inline-block;
+  margin-top: 8px;
+  font-size: 13px;
+  font-weight: bold;
+}
+
+.lead-photo {
+  margin: 0;
+  align-self: center;
+}
+
+.lead-photo img {
+  width: 100%;
+  display: block;
+  border: 1px solid #4e493e;
+  filter: grayscale(100%);
+}
+
+.lead-photo figcaption {
+  margin-top: 6px;
+  color: #665943;
+  font-size: 11px;
+  font-style: italic;
+  text-align: right;
+}
+.archive-search input {
+  padding: 7px 10px;
+  border: 1px solid #777064;
+  background: #f5f0e4;
+  color: #29271f;
+  font-family: inherit;
+}
+
+#search-status {
+  font-size: 13px;
+  font-style: italic;
+  color: #665943;
+}
+
+.load-more {
+  margin: 20px 0;
+  padding: 9px 18px;
+  border: 1px solid #38352c;
+  background: #f5f0e4;
+  color: #29271f;
+  font-family: inherit;
+  cursor: pointer;
+}
+
+.load-more:hover {
+  background: #e4dac7;
+}
